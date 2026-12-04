@@ -19,10 +19,10 @@ the venues' own records.
 |---|---|---|
 | Hours recorded, last 7 days | 168 of 168 | 168 of 168 |
 | Seconds with no recorder running, last 7 days | 5.1 s | 3.5 s |
-| Order books rebuilt and checked against the venue, last 7 days | checked 7 of 7 days, mismatches on 2 | checked 7 of 7 days, mismatches on 1, other faults on 3 |
-| Markets subscribed at any time on 2026-12-02 | 29,901 | 1,468 |
+| Order books rebuilt and checked against the venue, last 7 days | checked 7 of 7 days, mismatches on 2 | checked 7 of 7 days, mismatches on 1, other faults on 4 |
+| Markets subscribed at any time on 2026-12-03 | 28,593 | 1,271 |
 
-*Recording daily since 2026-09-19. This covers 2026-11-26 to 2026-12-02 (UTC). Updated 2026-12-03.*
+*Recording daily since 2026-09-19. This covers 2026-11-27 to 2026-12-03 (UTC). Updated 2026-12-04.*
 
 <!-- CAPTURE-STATS:END -->
 
