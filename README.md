@@ -18,11 +18,11 @@ the venues' own records.
 | | Kalshi | Polymarket |
 |---|---|---|
 | Hours recorded, last 7 days | 168 of 168 | 168 of 168 |
-| Seconds with no recorder running, last 7 days | 41.3 s | 12.0 s |
+| Seconds with no recorder running, last 7 days | 36.2 s | 8.5 s |
 | Order books rebuilt and checked against the venue, last 7 days | checked 7 of 7 days, mismatches on 4 | checked 7 of 7 days, mismatches on 1, other faults on 7 |
-| Markets subscribed at any time on 2026-12-07 | 4,368 | 1,656 |
+| Markets subscribed at any time on 2026-12-08 | 4,404 | 1,726 |
 
-*Recording daily since 2026-09-19. This covers 2026-12-01 to 2026-12-07 (UTC). Updated 2026-12-08.*
+*Recording daily since 2026-09-19. This covers 2026-12-02 to 2026-12-08 (UTC). Updated 2026-12-09.*
 
 <!-- CAPTURE-STATS:END -->
 
